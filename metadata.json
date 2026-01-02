@@ -1,0 +1,5 @@
+{
+  "name": "CSV Smart Filter",
+  "description": "A powerful CSV processing tool that allows users to upload, analyze, and filter data with semicolon/comma support and AI-driven insights.",
+  "requestFramePermissions": []
+}
