@@ -1,7 +1,7 @@
 
 import { CSVData } from "../types";
 
-export const parseCSV = (content: string, filename: string): CSVData => {
+export const parseCSV = (content: string): Omit<CSVData, 'filename'> => {
   const lines = content.split(/\r?\n/).filter(line => line.trim().length > 0);
   if (lines.length === 0) throw new Error("File is empty");
 
@@ -23,5 +23,5 @@ export const parseCSV = (content: string, filename: string): CSVData => {
     rows.push(row);
   }
 
-  return { headers, rows, filename };
+  return { headers, rows };
 };
